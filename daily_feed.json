@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:30:55Z",
+  "generated_at": "2026-11-29T08:01:04Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "RetainIQ",
-      "published_at": "2026-11-14T02:10:18-08:00",
-      "link": "https://www.producthunt.com/products/retainiq-2",
-      "summary": "Know which customers need attention, why & what to do next Discussion | Link"
+      "title": "Skillland",
+      "published_at": "2026-11-28T11:43:36-08:00",
+      "link": "https://www.producthunt.com/products/skillland",
+      "summary": "Agent skills, scored before you install them Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -60,7 +60,7 @@
     {
       "source": "Sequoia Capital",
       "type": "youtube",
-      "title": "OpenAI’s Noam Brown on Teaching AI to Think Before Acting (Live at No Limit Finals)",
+      "title": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence (Live at No Limit Finals)",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
       "summary": ""
@@ -76,9 +76,9 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Jensen Huang's $1TRN Return: What Happens Now | Applied Compute, Bill.com & Mailchimp Acquisitions",
+      "title": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | Juicebox Co-founder",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=UGSSg8vv8vg",
+      "link": "https://www.youtube.com/watch?v=DJ6TPvs9NWw",
       "summary": ""
     },
     {
@@ -100,9 +100,9 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "How To Build A Jet Engine From Scratch",
+      "title": "We Built An AI Coworker At YC That You Can Use For Free",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+      "link": "https://www.youtube.com/watch?v=2e0fJekCBxk",
       "summary": ""
     }
   ]
