@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T16:44:38Z",
+  "generated_at": "2026-12-02T22:09:28Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
-      "published_at": "Tue, 01 Dec 2026 15:03:03 GMT",
-      "link": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
-      "summary": "A mix of good news and bad news for lattice cryptography"
+      "title": "Upside-down hiring",
+      "published_at": "Wed, 02 Dec 2026 15:00:53 GMT",
+      "link": "https://www.a16z.news/p/upside-down-hiring",
+      "summary": "There is no substitute for the person who Knows What To Do"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Maple Collects $5.3M Seed Funding",
-      "published_at": "30 Nov 2026 14:30:53 CDT",
-      "link": "https://vcnewsdaily.com/maple/venture-capital-funding/rbxgysfkwf",
-      "summary": "AUSTIN, TX, Maple, a startup that sells private AI tools, closed an oversubscribed $5.3 million seed round."
+      "title": "Polarity Surgical Gains $10.5M Funding",
+      "published_at": "02 Dec 2026 14:26:41 CDT",
+      "link": "https://vcnewsdaily.com/polarity-surgical/venture-capital-funding/crgjrjxjpp",
+      "summary": "MENLO PARK, CA, SOSV HAX portfolio company Polarity Surgical raised a $10.5M Seed round."
     },
     {
       "source": "YC Launches",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "RELAI Agent Eval Loop",
-      "published_at": "2026-11-20T12:24:14-08:00",
-      "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
-      "summary": "Make your coding agent measurably better at your codebase Discussion | Link"
+      "title": "Wellows 2.0",
+      "published_at": "2026-11-27T04:08:36-08:00",
+      "link": "https://www.producthunt.com/products/wellows-3",
+      "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,7 +52,7 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "Why AI Could Help Players Build the Next Minecraft?",
+      "title": "How Spawn Uses Claude to Build Games and Run the Company",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=5SLCzk56hb8",
       "summary": ""
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "LinkedIn CEO: The Job Market Is Frozen. Here’s How People Still Get Hired",
+      "title": "LinkedIn CEO: Founders Are Up 70%. AI Now Does the Boring Part",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=iIHrpyXol0s",
       "summary": ""
@@ -84,9 +84,9 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "title": "How Google Trains Gemini 4 to Ship Code You’d Actually Merge",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "link": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
       "summary": ""
     },
     {
@@ -100,9 +100,9 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "How To Build The Future: Supabase",
+      "title": "xAI Co-Founder’s New Bet: Train Your Own AI",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+      "link": "https://www.youtube.com/watch?v=78uR65ljtUU",
       "summary": ""
     }
   ]
