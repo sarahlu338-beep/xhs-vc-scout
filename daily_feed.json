@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T01:32:59Z",
+  "generated_at": "2026-12-05T08:32:58Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Infinite Hands: Healthcare’s Robotics Moment",
-      "published_at": "Thu, 03 Dec 2026 18:30:55 GMT",
-      "link": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
-      "summary": "There is no substitute for the person who Knows What To Do"
+      "title": "Charts of the Week: Situation Monitoring Is So Back",
+      "published_at": "Fri, 04 Dec 2026 15:02:00 GMT",
+      "link": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+      "summary": "Midterms (And Data Centers) On My Mind; Agents Go Shopping; Don’t Sleep On Agentic Gaming (and Ads); Did A New Game Drop? I Hadn’t Hea"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Aevius Raises $22M Financing Round",
-      "published_at": "03 Dec 2026 14:57:55 CDT",
-      "link": "https://vcnewsdaily.com/aevius/venture-capital-funding/rrmyhdbrxr",
-      "summary": "BOSTON, MA, Aevius, the clinical intelligence company making medicine computable, has announced $22 million in funding led by Insight Partners."
+      "title": "Panthalassa Snags $250M In Funding",
+      "published_at": "04 Dec 2026 14:17:36 CDT",
+      "link": "https://vcnewsdaily.com/panthalassa/venture-capital-funding/zwvvmrmyzd",
+      "summary": "PORTLAND, OR, Floating data center startup, Panthalassa, has raised an additional $250 million as it continues the development of its wave-powered craft."
     },
     {
       "source": "YC Launches",
@@ -36,25 +36,25 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Waku Agent",
-      "published_at": "2026-12-02T12:23:15-08:00",
-      "link": "https://www.producthunt.com/products/waku-one",
-      "summary": "Say it once on your phone, and every AI agent remembers Discussion | Link"
+      "title": "AsoX",
+      "published_at": "2026-12-04T02:20:40-08:00",
+      "link": "https://www.producthunt.com/products/asox",
+      "summary": "ASO with Apple Ads data for indie iOS & Android developers Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
-      "title": "Partnering with Ora: The Agentic Web",
-      "published_at": "Wed, 02 Dec 2026 00:00:00 -0000",
-      "link": "https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web",
-      "summary": "Assaf and Liad have a history of being both early and right. As they’ve grown Ora from an idea into a company, we’ve seen up close what sets them apart."
+      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0000",
+      "link": "https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem",
+      "summary": "Demis Hassabis, Max Jaderberg and their team are on a mission to improve human health by solving disease with AI."
     },
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "How AI Detection Actually Works",
+      "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=2q3hhDDmgpQ",
+      "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
       "summary": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "LinkedIn CEO: Being Qualified Isn't Enough Anymore. Here's What Gets You Hired",
+      "title": "LinkedIn CEO: Founders Are Up 70%. AI Now Does the Boring Part",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=iIHrpyXol0s",
       "summary": ""
@@ -76,7 +76,7 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Leopold's $1 TRILLION AI Revenue Prediction & a16z Targets $20BN New Fund",
+      "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fhVLtBTbe9A",
       "summary": ""
@@ -84,15 +84,15 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How Do You Eval AI for Drug Discovery? — Sri Kosuri, Octant",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "link": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Why Simon Willison isn’t scared of an AI takeover",
+      "title": "Coding is solved: Now what do we do? | Simon Willison",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=izuAcwXLDso",
       "summary": ""
@@ -100,9 +100,9 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "The $1B Bet on AI Models You Can Own",
+      "title": "Inside The Startup Connecting Bluetooth To Space",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
       "summary": ""
     }
   ]
