@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:32:58Z",
+  "generated_at": "2026-12-06T08:18:43Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "AsoX",
-      "published_at": "2026-12-04T02:20:40-08:00",
-      "link": "https://www.producthunt.com/products/asox",
-      "summary": "ASO with Apple Ads data for indie iOS & Android developers Discussion | Link"
+      "title": "2026 Year in Code",
+      "published_at": "2026-12-01T04:02:21-08:00",
+      "link": "https://www.producthunt.com/products/2026-year-in-code",
+      "summary": "Your coding year summarized with GitHub Wrapped Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,7 +52,7 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+      "title": "Why Cheaper Missiles Could Help Prevent the Next War",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
       "summary": ""
@@ -76,15 +76,15 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
+      "title": "How I lost BILLIONS missing out on Cursor & why new chip companies are UNINVESTABLE | Recursive CEO",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=fhVLtBTbe9A",
+      "link": "https://www.youtube.com/watch?v=YjTriVKrMnI",
       "summary": ""
     },
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "title": "How Do You Benchmark AGI?",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
       "summary": ""
