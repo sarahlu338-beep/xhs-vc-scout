@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:18:43Z",
+  "generated_at": "2026-12-07T09:07:21Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "2026 Year in Code",
-      "published_at": "2026-12-01T04:02:21-08:00",
-      "link": "https://www.producthunt.com/products/2026-year-in-code",
-      "summary": "Your coding year summarized with GitHub Wrapped Discussion | Link"
+      "title": "Opaline",
+      "published_at": "2026-12-06T12:27:39-08:00",
+      "link": "https://www.producthunt.com/products/rudel",
+      "summary": "Local analytics for Claude Code, Codex and Antigravity Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,9 +52,9 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "Why Cheaper Missiles Could Help Prevent the Next War",
+      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
+      "link": "https://www.youtube.com/watch?v=oXqDllZfe5g",
       "summary": ""
     },
     {
@@ -84,17 +84,17 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How Do You Benchmark AGI?",
+      "title": "The 2026 AI Reading List for Engineers — From Recursive Language Models to DeepSeek",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
+      "link": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Coding is solved: Now what do we do? | Simon Willison",
+      "title": "WTF is a forward-deployed engineer?",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=izuAcwXLDso",
+      "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
       "summary": ""
     },
     {
