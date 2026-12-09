@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T11:23:51Z",
+  "generated_at": "2026-12-09T12:05:06Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "The Innovator’s DiLLMa",
-      "published_at": "Mon, 07 Dec 2026 15:02:19 GMT",
-      "link": "https://www.a16z.news/p/the-innovators-dillma",
-      "summary": "Disruption Theory is back, and more relevant than ever"
+      "title": "The a16z Growth Engineer Fellowship is back",
+      "published_at": "Tue, 08 Dec 2026 17:30:58 GMT",
+      "link": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
+      "summary": "An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "DatologyAI Secures $100M Series B",
-      "published_at": "07 Dec 2026 13:55:11 CDT",
-      "link": "https://vcnewsdaily.com/datologyai/venture-capital-funding/vbsblkfbwf",
-      "summary": "SAN FRANCISCO, CA, DatologyAI announced $100 million in Series B funding."
+      "title": "Crystil Scores $6M Seed Financing Round",
+      "published_at": "08 Dec 2026 17:24:51 CDT",
+      "link": "https://vcnewsdaily.com/crystil/venture-capital-funding/bhjldwzbdy",
+      "summary": "AUSTIN, TX, Crystil, which ties enterprise AI spend to the customers, teams and outcomes behind it, today announced it raised $6 million in an oversubscribed seed round."
     },
     {
       "source": "YC Launches",
@@ -36,25 +36,25 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Callhome by Casco",
-      "published_at": "2026-12-07T12:25:43-08:00",
-      "link": "https://www.producthunt.com/products/callhome-by-casco",
-      "summary": "Test webhooks without leaving your coding agent Discussion | Link"
+      "title": "Invenio",
+      "published_at": "2026-12-08T06:18:20-08:00",
+      "link": "https://www.producthunt.com/products/invenio",
+      "summary": "Offline AI search for videos, photos & faces on Mac Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
-      "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
-      "published_at": "Fri, 04 Dec 2026 00:00:00 -0000",
-      "link": "https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem",
-      "summary": "Demis Hassabis, Max Jaderberg and their team are on a mission to improve human health by solving disease with AI."
+      "title": "Partnering with Valkai: Closing the Gap Between Discovery and Patients",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 -0000",
+      "link": "https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
+      "summary": "Vignesh and Steven are building agent systems for life sciences."
     },
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
       "summary": ""
     },
     {
@@ -68,9 +68,9 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "LinkedIn CEO: Founders Are Up 70%. AI Now Does the Boring Part",
+      "title": "Google's Head of Research: AI Makes These 2 Skills Worth More",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=iIHrpyXol0s",
+      "link": "https://www.youtube.com/watch?v=W4TATlqBD0A",
       "summary": ""
     },
     {
@@ -84,9 +84,9 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Can a Robot Learn a Task From Just 10 Videos? — Fred Parietti, Multiply Labs",
+      "title": "⚡️ Who Owns the Tool Layer of AI? — Jan Čurn, CEO of Apify",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "link": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
       "summary": ""
     },
     {
@@ -100,9 +100,9 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "Robotics Hype vs. Reality | YC Paper Club",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+      "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
       "summary": ""
     }
   ]
