@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T12:05:06Z",
+  "generated_at": "2026-12-10T14:53:22Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "The a16z Growth Engineer Fellowship is back",
-      "published_at": "Tue, 08 Dec 2026 17:30:58 GMT",
-      "link": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
-      "summary": "An 8-week cohort for growth engineering leaders from Ramp, Cursor, Notion and Profound"
+      "title": "Investing in Tacit Labs",
+      "published_at": "Thu, 10 Dec 2026 14:02:35 GMT",
+      "link": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice."
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Crystil Scores $6M Seed Financing Round",
-      "published_at": "08 Dec 2026 17:24:51 CDT",
-      "link": "https://vcnewsdaily.com/crystil/venture-capital-funding/bhjldwzbdy",
-      "summary": "AUSTIN, TX, Crystil, which ties enterprise AI spend to the customers, teams and outcomes behind it, today announced it raised $6 million in an oversubscribed seed round."
+      "title": "Curium Emerges from Stealth With $9M In Seed Funding",
+      "published_at": "09 Dec 2026 12:58:34 CDT",
+      "link": "https://vcnewsdaily.com/curium/venture-capital-funding/kwgxmjgvfs",
+      "summary": "SAN FRANCISCO, CA, Curium, the platform for winning buying decisions made on AI, emerged from stealth with $9 million in seed funding."
     },
     {
       "source": "YC Launches",
@@ -36,25 +36,25 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Invenio",
-      "published_at": "2026-12-08T06:18:20-08:00",
-      "link": "https://www.producthunt.com/products/invenio",
-      "summary": "Offline AI search for videos, photos & faces on Mac Discussion | Link"
+      "title": "AI Search Console by Writesonic",
+      "published_at": "2026-12-09T22:01:27-08:00",
+      "link": "https://www.producthunt.com/products/writesonic-2",
+      "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
-      "title": "Partnering with Valkai: Closing the Gap Between Discovery and Patients",
-      "published_at": "Wed, 09 Dec 2026 00:00:00 -0000",
-      "link": "https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
-      "summary": "Vignesh and Steven are building agent systems for life sciences."
+      "title": "Partnering with Tacit Labs: Advancing the Scientific Frontier",
+      "published_at": "Thu, 10 Dec 2026 00:00:00 -0000",
+      "link": "https://www.sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+      "summary": "Nicole and Anne Marie are turning the know-how of scientists into training data for AI."
     },
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "link": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
       "summary": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Google's Head of Research: AI Makes These 2 Skills Worth More",
+      "title": "Google's Head of Research: The AI Shift Most People Are Missing",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=W4TATlqBD0A",
       "summary": ""
@@ -92,7 +92,7 @@
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "We’re entering the era of generalists | Inside tech’s next wave",
+      "title": "Why companies are hiring generalists | Inside tech’s next wave",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
       "summary": ""
