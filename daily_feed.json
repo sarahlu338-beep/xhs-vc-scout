@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T14:53:22Z",
+  "generated_at": "2026-12-11T15:53:29Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Investing in Tacit Labs",
-      "published_at": "Thu, 10 Dec 2026 14:02:35 GMT",
-      "link": "https://www.a16z.news/p/investing-in-tacit-labs",
-      "summary": "This newsletter is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice."
+      "title": "Charts of the Week: Agents Pay In Cache",
+      "published_at": "Fri, 11 Dec 2026 15:08:04 GMT",
+      "link": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Curium Emerges from Stealth With $9M In Seed Funding",
-      "published_at": "09 Dec 2026 12:58:34 CDT",
-      "link": "https://vcnewsdaily.com/curium/venture-capital-funding/kwgxmjgvfs",
-      "summary": "SAN FRANCISCO, CA, Curium, the platform for winning buying decisions made on AI, emerged from stealth with $9 million in seed funding."
+      "title": "World Mechanics Launches With $30M",
+      "published_at": "10 Dec 2026 17:48:38 CDT",
+      "link": "https://vcnewsdaily.com/world-mechanics/venture-capital-funding/cxjclgjzjw",
+      "summary": "SAN FRANCISCO, CA, World Mechanics, a frontier AI research lab and public benefit corporation building interpretability for models of the physical world, has launched with $30 million in pre-seed funding."
     },
     {
       "source": "YC Launches",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "AI Search Console by Writesonic",
-      "published_at": "2026-12-09T22:01:27-08:00",
-      "link": "https://www.producthunt.com/products/writesonic-2",
-      "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link"
+      "title": "Tacit Headphones",
+      "published_at": "2026-12-01T09:04:55-08:00",
+      "link": "https://www.producthunt.com/products/tacit-headphones",
+      "summary": "Headphones that turn silently mouthed words into AI prompts Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,9 +52,9 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+      "title": "Why AI Is Now a Wall Street Story | Benedict Evans",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=Hctv7c0tqoc",
+      "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
       "summary": ""
     },
     {
@@ -76,23 +76,23 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+      "title": "Jensen Huang Grilled By Senate | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=PJl4T1vZ-nI",
+      "link": "https://www.youtube.com/watch?v=Ygv9N0p7CL8",
       "summary": ""
     },
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "⚡️ Who Owns the Tool Layer of AI? — Jan Čurn, CEO of Apify",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "link": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Why companies are hiring generalists | Inside tech’s next wave",
+      "title": "Silicon Valley’s most sought-after role right now |  Inside tech’s fastest-growing hiring trend",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
       "summary": ""
