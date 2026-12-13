@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:08:03Z",
+  "generated_at": "2026-12-13T13:56:28Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Pocket Clear",
-      "published_at": "2026-12-08T10:38:47-08:00",
-      "link": "https://www.producthunt.com/products/pocket-clear-2",
-      "summary": "The 5-second expense tracker Discussion | Link"
+      "title": "Nimbra",
+      "published_at": "2026-11-29T05:27:41-08:00",
+      "link": "https://www.producthunt.com/products/nimbra",
+      "summary": "A fast, native email client for Mac, Windows and Linux Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Google's Head of Research: The AI Shift Most People Are Missing",
+      "title": "Google’s Head of Research: You’re Thinking Too Small About AI",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=W4TATlqBD0A",
       "summary": ""
@@ -84,7 +84,7 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "title": "How Lovable Runs 100 Coding Agents in Parallel",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
       "summary": ""
@@ -92,9 +92,9 @@
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Silicon Valley’s most sought-after role right now |  Inside tech’s fastest-growing hiring trend",
+      "title": "A reminder: 88 minutes on the basics of building anything | Jeff Patton",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+      "link": "https://www.youtube.com/watch?v=asPA1ke_c8c",
       "summary": ""
     },
     {
