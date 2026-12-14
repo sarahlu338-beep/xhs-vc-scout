@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:56:28Z",
+  "generated_at": "2026-12-14T14:58:12Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Nimbra",
-      "published_at": "2026-11-29T05:27:41-08:00",
-      "link": "https://www.producthunt.com/products/nimbra",
-      "summary": "A fast, native email client for Mac, Windows and Linux Discussion | Link"
+      "title": "Jason AI GTM Harness",
+      "published_at": "2026-12-03T01:41:19-08:00",
+      "link": "https://www.producthunt.com/products/reply-io",
+      "summary": "A GTM team of nine specialists inside your AI agent Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Google’s Head of Research: You’re Thinking Too Small About AI",
+      "title": "Google's Head of Research: The AI Shift Most People Are Missing",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=W4TATlqBD0A",
       "summary": ""
@@ -76,7 +76,7 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Factory CRO: How to Close $10M+ Deals in Months & Why AI Sales Salaries Are Insane",
+      "title": "Factory CRO: Why the Best Sales Reps Only Need One Account & How to Close $10M Deals",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=YpNnUfXKhHI",
       "summary": ""
@@ -84,15 +84,15 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How Lovable Runs 100 Coding Agents in Parallel",
+      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "link": "https://www.youtube.com/watch?v=c6005rsvdAg",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "A reminder: 88 minutes on the basics of building anything | Jeff Patton",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=asPA1ke_c8c",
       "summary": ""
