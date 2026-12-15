@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T14:58:12Z",
+  "generated_at": "2026-12-15T19:52:56Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Charts of the Week: Agents Pay In Cache",
-      "published_at": "Fri, 11 Dec 2026 15:08:04 GMT",
-      "link": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-      "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?"
+      "title": "Investing in Manifest",
+      "published_at": "Tue, 15 Dec 2026 17:50:28 GMT",
+      "link": "https://www.a16z.news/p/investing-in-manifest",
+      "summary": "a16z co-leads Manifest’s seed round"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "ZaiNar Raises $190M Series A2 Financing",
-      "published_at": "11 Dec 2026 14:59:02 CDT",
-      "link": "https://vcnewsdaily.com/zainar/venture-capital-funding/clytmhvjnc",
-      "summary": "BELMONT, CA, ZaiNar, the foundation layer for physical AI, announced it has raised $190 million in a Series A2 financing at a $3.5 billion post-money valuation."
+      "title": "Aurascape Announces $55M Series B",
+      "published_at": "15 Dec 2026 11:11:59 CDT",
+      "link": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
+      "summary": "SANTA CLARA, CA, Aurascape, the AI security company, today announced $55 million in Series B funding."
     },
     {
       "source": "YC Launches",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Jason AI GTM Harness",
-      "published_at": "2026-12-03T01:41:19-08:00",
-      "link": "https://www.producthunt.com/products/reply-io",
-      "summary": "A GTM team of nine specialists inside your AI agent Discussion | Link"
+      "title": "Unite MCP",
+      "published_at": "2026-12-07T07:09:24-08:00",
+      "link": "https://www.producthunt.com/products/unite-mcp",
+      "summary": "Create winning ads and pre-test them in Claude Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,9 +52,9 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "The Two Things That Changed in AI This Year",
+      "title": "How a Team Inside Goldman Sachs Became the Model for Sixth Street",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "link": "https://www.youtube.com/watch?v=1VSE7szTivg",
       "summary": ""
     },
     {
@@ -68,17 +68,17 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Google's Head of Research: The AI Shift Most People Are Missing",
+      "title": "Former Yahoo CEO: AI Is Bigger Than Search & Mobile — Here’s What to Build | Marissa Mayer",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=W4TATlqBD0A",
+      "link": "https://www.youtube.com/watch?v=wUjO8qWBHeg",
       "summary": ""
     },
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Factory CRO: Why the Best Sales Reps Only Need One Account & How to Close $10M Deals",
+      "title": "Inside Europe’s #1 VC Firm | Why Tranched Rounds are a Ponzi Scheme | Creandum GP, Peter Specht",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=YpNnUfXKhHI",
+      "link": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
       "summary": ""
     },
     {
@@ -92,17 +92,17 @@
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "title": "How on earth does Google keep taking the AI lead?",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+      "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "summary": ""
     },
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "title": "How DoorDash Is Building For The Agentic Era",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "link": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
       "summary": ""
     }
   ]
