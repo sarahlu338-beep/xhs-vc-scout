@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:52:56Z",
+  "generated_at": "2026-12-16T11:57:19Z",
   "items": [
     {
       "source": "a16z News",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Aurascape Announces $55M Series B",
-      "published_at": "15 Dec 2026 11:11:59 CDT",
-      "link": "https://vcnewsdaily.com/aurascape/venture-capital-funding/zttvszxybj",
-      "summary": "SANTA CLARA, CA, Aurascape, the AI security company, today announced $55 million in Series B funding."
+      "title": "Smirk Health Receives $12M Seed Round",
+      "published_at": "15 Dec 2026 14:40:15 CDT",
+      "link": "https://vcnewsdaily.com/smirk-health/venture-capital-funding/rmwxfxyhxx",
+      "summary": "AUSTIN, TX, Smirk Health today announced it has raised $12 million in seed funding to expand its Mobile Health Benefits offering."
     },
     {
       "source": "YC Launches",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Unite MCP",
-      "published_at": "2026-12-07T07:09:24-08:00",
-      "link": "https://www.producthunt.com/products/unite-mcp",
-      "summary": "Create winning ads and pre-test them in Claude Discussion | Link"
+      "title": "Clypy Teams",
+      "published_at": "2026-12-15T22:20:19-08:00",
+      "link": "https://www.producthunt.com/products/clypy",
+      "summary": "Saved replies for your whole team, on every device Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Former Yahoo CEO: AI Is Bigger Than Search & Mobile — Here’s What to Build | Marissa Mayer",
+      "title": "Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=wUjO8qWBHeg",
       "summary": ""
@@ -76,7 +76,7 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Inside Europe’s #1 VC Firm | Why Tranched Rounds are a Ponzi Scheme | Creandum GP, Peter Specht",
+      "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
       "summary": ""
@@ -84,15 +84,15 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "link": "https://www.youtube.com/watch?v=RCHv_id4yJU",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "How on earth does Google keep taking the AI lead?",
+      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "summary": ""
