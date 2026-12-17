@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T11:57:19Z",
+  "generated_at": "2026-12-17T06:43:06Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Investing in Manifest",
-      "published_at": "Tue, 15 Dec 2026 17:50:28 GMT",
-      "link": "https://www.a16z.news/p/investing-in-manifest",
-      "summary": "a16z co-leads Manifest’s seed round"
+      "title": "Big Ideas 2027: Part 2",
+      "published_at": "Wed, 16 Dec 2026 17:02:04 GMT",
+      "link": "https://www.a16z.news/p/big-ideas-2027-part-2",
+      "summary": "The biggest problems builders will tackle in 2027, according to our partners"
     },
     {
       "source": "TechCrunch Startups",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Smirk Health Receives $12M Seed Round",
-      "published_at": "15 Dec 2026 14:40:15 CDT",
-      "link": "https://vcnewsdaily.com/smirk-health/venture-capital-funding/rmwxfxyhxx",
-      "summary": "AUSTIN, TX, Smirk Health today announced it has raised $12 million in seed funding to expand its Mobile Health Benefits offering."
+      "title": "Coinflow Snags $42M Strategic Round",
+      "published_at": "16 Dec 2026 14:13:01 CDT",
+      "link": "https://vcnewsdaily.com/coinflow/venture-capital-funding/lfznynppkt",
+      "summary": "CHICAGO, IL, Coinflow, the global payments infrastructure company connecting payment networks around the world, announced a $42 million funding."
     },
     {
       "source": "YC Launches",
@@ -36,25 +36,25 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Clypy Teams",
-      "published_at": "2026-12-15T22:20:19-08:00",
-      "link": "https://www.producthunt.com/products/clypy",
-      "summary": "Saved replies for your whole team, on every device Discussion | Link"
+      "title": "Google Lyria 4",
+      "published_at": "2026-12-15T10:02:16-08:00",
+      "link": "https://www.producthunt.com/products/google",
+      "summary": "Make, edit and remix songs with stems and a song plan Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
       "type": "website",
-      "title": "Partnering with Tacit Labs: Advancing the Scientific Frontier",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0000",
-      "link": "https://www.sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
-      "summary": "Nicole and Anne Marie are turning the know-how of scientists into training data for AI."
+      "title": "Building at Cyera Speed",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0000",
+      "link": "https://www.sequoiacap.com/article/building-at-cyera-speed",
+      "summary": "Yotam Segev, Tamar Bar-Ilan and Yonatan Itai started a cybersecurity company because it was their area of expertise. Now, the work feels existential."
     },
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "How a Team Inside Goldman Sachs Became the Model for Sixth Street",
+      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=1VSE7szTivg",
+      "link": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
       "summary": ""
     },
     {
@@ -76,7 +76,7 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
+      "title": "Inside Europe’s #1 VC Firm | Why Tranched Rounds are a Ponzi Scheme | Creandum GP, Peter Specht",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
       "summary": ""
@@ -84,15 +84,15 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title": "🔬 Why Gene Therapy Has an Alignment Problem — Dyno Therapeutics",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "link": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+      "title": "A 75-minute class on how to build a frontier model",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "summary": ""
