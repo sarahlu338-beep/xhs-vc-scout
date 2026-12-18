@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T06:43:06Z",
+  "generated_at": "2026-12-18T05:58:42Z",
   "items": [
     {
       "source": "a16z News",
       "type": "website",
-      "title": "Big Ideas 2027: Part 2",
-      "published_at": "Wed, 16 Dec 2026 17:02:04 GMT",
-      "link": "https://www.a16z.news/p/big-ideas-2027-part-2",
-      "summary": "The biggest problems builders will tackle in 2027, according to our partners"
+      "title": "Stripe & the APIs of the Future",
+      "published_at": "Thu, 17 Dec 2026 15:02:24 GMT",
+      "link": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+      "summary": "What people still misunderstand about Stripe"
     },
     {
       "source": "TechCrunch Startups",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Google Lyria 4",
-      "published_at": "2026-12-15T10:02:16-08:00",
-      "link": "https://www.producthunt.com/products/google",
-      "summary": "Make, edit and remix songs with stems and a song plan Discussion | Link"
+      "title": "LayerPx",
+      "published_at": "2026-12-07T07:37:19-08:00",
+      "link": "https://www.producthunt.com/products/layer-4",
+      "summary": "From messy ideas to a plan tree for solo or team work Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,9 +52,9 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
+      "title": "Why the Biggest Winners in Tech Can Still Be Underestimated",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+      "link": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
       "summary": ""
     },
     {
@@ -76,23 +76,23 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Inside Europe’s #1 VC Firm | Why Tranched Rounds are a Ponzi Scheme | Creandum GP, Peter Specht",
+      "title": "Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Bitcoin Collapse & Cyber Stocks Surge",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=6j05Rs-XxrA",
+      "link": "https://www.youtube.com/watch?v=twwbpWMRvv8",
       "summary": ""
     },
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "🔬 Why Gene Therapy Has an Alignment Problem — Dyno Therapeutics",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+      "link": "https://www.youtube.com/watch?v=SX1e13JPYvA",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "A 75-minute class on how to build a frontier model",
+      "title": "Can Google steal back the frontier?",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "summary": ""
