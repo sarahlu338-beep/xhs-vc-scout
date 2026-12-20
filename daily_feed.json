@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:47:26Z",
+  "generated_at": "2026-12-20T05:44:43Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Snap by Brila",
-      "published_at": "2026-12-17T11:11:12-08:00",
-      "link": "https://www.producthunt.com/products/snap-by-brila",
-      "summary": "Build a website from a single video of your business Discussion | Link"
+      "title": "NeedleVox",
+      "published_at": "2026-12-10T13:29:44-08:00",
+      "link": "https://www.producthunt.com/products/needlevox",
+      "summary": "4 MB offline Mac voice input for Vibe Coding Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,7 +52,7 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
       "summary": ""
@@ -76,15 +76,15 @@
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Bitcoin Collapse & Cyber Stocks Surge",
+      "title": "10 Lessons from 1,000+ Investments | Missing Etched & Hugging Face and How it Changed Me | Ed Lando",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=twwbpWMRvv8",
+      "link": "https://www.youtube.com/watch?v=JEXN5KyWSNk",
       "summary": ""
     },
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
       "summary": ""
@@ -92,7 +92,7 @@
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Can Google steal back the frontier?",
+      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "summary": ""
