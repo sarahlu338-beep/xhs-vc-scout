@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:06:56Z",
+  "generated_at": "2026-12-23T06:40:04Z",
   "items": [
     {
       "source": "a16z News",
@@ -20,10 +20,10 @@
     {
       "source": "VC News Daily",
       "type": "website",
-      "title": "Nyra Nets $77M Series B",
-      "published_at": "21 Dec 2026 13:56:58 CDT",
-      "link": "https://vcnewsdaily.com/nyra-medical/venture-capital-funding/tkbnfhmdfd",
-      "summary": "ATLANTA, GA, Nyra Medical, a clinical-stage medical technology company, announced the closing of an oversubscribed $77 million Series B financing co-led by Norwest and Arboretum Ventures."
+      "title": "FaceSign Launches With $3.7M Seed",
+      "published_at": "22 Dec 2026 14:31:54 CDT",
+      "link": "https://vcnewsdaily.com/facesign/venture-capital-funding/krtwnrhlyd",
+      "summary": "LOS ANGELES, CA, FaceSign has announced its commercial launch and $3.7 million in seed funding."
     },
     {
       "source": "YC Launches",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Tembo Bots",
-      "published_at": "2026-12-15T10:10:22-08:00",
-      "link": "https://www.producthunt.com/products/tembo-bots",
-      "summary": "Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link"
+      "title": "Claude Opus 5.6",
+      "published_at": "2026-12-21T12:08:49-08:00",
+      "link": "https://www.producthunt.com/products/claude",
+      "summary": "Anthropic's new model for coding, design and 3D builds Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -52,9 +52,9 @@
     {
       "source": "a16z",
       "type": "youtube",
-      "title": "What a Former Roblox CPO and YouTube VP Sees Coming in AI",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
+      "link": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
       "summary": ""
     },
     {
@@ -68,23 +68,23 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer",
+      "title": "Google X Founder: The 3 Biggest Business Opportunities in the AI Era",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=wUjO8qWBHeg",
+      "link": "https://www.youtube.com/watch?v=9jyAYHFLEd0",
       "summary": ""
     },
     {
       "source": "20VC",
       "type": "youtube",
-      "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
+      "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=JEXN5KyWSNk",
+      "link": "https://www.youtube.com/watch?v=utTTa5vPlrw",
       "summary": ""
     },
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "Why Y Combinator Needs 4 Million Lines of Code — YC Partner Jared Friedman",
+      "title": "How YC Startups Go From $0 to $2M ARR in 3 Months — Jared Friedman",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=Jb9useQG_TE",
       "summary": ""
@@ -92,17 +92,17 @@
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+      "title": "Why AI is creating a new type of social behaviour",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+      "link": "https://www.youtube.com/watch?v=jYb8SDka3aw",
       "summary": ""
     },
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "How DoorDash Is Building For The Agentic Era",
+      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+      "link": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
       "summary": ""
     }
   ]
