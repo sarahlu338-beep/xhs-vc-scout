@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:40:04Z",
+  "generated_at": "2026-12-24T06:51:09Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Claude Opus 5.6",
-      "published_at": "2026-12-21T12:08:49-08:00",
-      "link": "https://www.producthunt.com/products/claude",
-      "summary": "Anthropic's new model for coding, design and 3D builds Discussion | Link"
+      "title": "Statefold",
+      "published_at": "2026-12-20T00:33:55-08:00",
+      "link": "https://www.producthunt.com/products/statefold-2",
+      "summary": "Run Claude Code, Codex and more in the cloud, on your plan Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Google X Founder: The 3 Biggest Business Opportunities in the AI Era",
+      "title": "Waymo Founder: \"I Wish I Was in My 20s again\" | Sebastian Thrun",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=9jyAYHFLEd0",
       "summary": ""
@@ -84,7 +84,7 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How YC Startups Go From $0 to $2M ARR in 3 Months — Jared Friedman",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=Jb9useQG_TE",
       "summary": ""
