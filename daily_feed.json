@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:51:09Z",
+  "generated_at": "2026-12-25T07:08:28Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "Statefold",
-      "published_at": "2026-12-20T00:33:55-08:00",
-      "link": "https://www.producthunt.com/products/statefold-2",
-      "summary": "Run Claude Code, Codex and more in the cloud, on your plan Discussion | Link"
+      "title": "21st",
+      "published_at": "2026-12-23T09:39:21-08:00",
+      "link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "summary": "Teach your coding agent your design taste Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -68,7 +68,7 @@
     {
       "source": "Silicon Valley Girl",
       "type": "youtube",
-      "title": "Waymo Founder: \"I Wish I Was in My 20s again\" | Sebastian Thrun",
+      "title": "Google X Founder: The 3 Biggest Business Opportunities in the AI Era",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=9jyAYHFLEd0",
       "summary": ""
@@ -84,15 +84,15 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "title": "How to Catch More Bugs Per Dollar — Greptile CEO Daksh Gupta",
       "published_at": "",
-      "link": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "link": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
       "summary": ""
     },
     {
       "source": "Lenny's Podcast",
       "type": "youtube",
-      "title": "Why AI is creating a new type of social behaviour",
+      "title": "What happens when everyone become a creator?",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=jYb8SDka3aw",
       "summary": ""
@@ -100,7 +100,7 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+      "title": "This Startup Processes 5% Of The Philippines GDP",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
       "summary": ""
