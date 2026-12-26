@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:08:28Z",
+  "generated_at": "2026-12-26T06:49:12Z",
   "items": [
     {
       "source": "a16z News",
@@ -36,10 +36,10 @@
     {
       "source": "Product Hunt",
       "type": "website",
-      "title": "21st",
-      "published_at": "2026-12-23T09:39:21-08:00",
-      "link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "summary": "Teach your coding agent your design taste Discussion | Link"
+      "title": "Pushary for Partners",
+      "published_at": "2026-12-14T06:08:15-08:00",
+      "link": "https://www.producthunt.com/products/pushary",
+      "summary": "Bring users back when your AI agent needs their OK Discussion | Link"
     },
     {
       "source": "Sequoia Stories",
@@ -84,7 +84,7 @@
     {
       "source": "Latent Space",
       "type": "youtube",
-      "title": "How to Catch More Bugs Per Dollar — Greptile CEO Daksh Gupta",
+      "title": "How Greptile Turned a $20 Chatbot Into a $750M AI Code Review Company",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
       "summary": ""
@@ -100,7 +100,7 @@
     {
       "source": "YC Official",
       "type": "youtube",
-      "title": "This Startup Processes 5% Of The Philippines GDP",
+      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
       "published_at": "",
       "link": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
       "summary": ""
